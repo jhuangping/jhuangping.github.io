@@ -1,0 +1,1 @@
+import{_ as t}from"./LatticeHeadline-C4qOb4iX.js";import{c as n,e as o,a as c,_ as a}from"./index-CccOGqcb.js";function r(s,i){const e=t;return c(),n("div",null,[o(e,{title:"bg-img",subtitle:"background"})])}const _={},p=a(_,[["render",r]]);export{p as default};
